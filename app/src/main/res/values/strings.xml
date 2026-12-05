@@ -1,5 +1,12 @@
 <resources>
     <string name="app_name">Android_lab_class</string>
     <string name="title_activity_maps">Maps</string>
+    <string name="form_title">Internet Connectivity Form</string>
+    <string name="hint_enter_name">Enter Name</string>
+    <string name="hint_enter_email">Enter Email</string>
+    <string name="hint_enter_phone">Enter Phone Number</string>
+    <string name="hint_enter_message">Enter Message</string>
+    <string name="submit">Submit</string>
+    <string name="clear">Clear</string>
 </resources>
 
